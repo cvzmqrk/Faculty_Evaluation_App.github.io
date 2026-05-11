@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "FPES La Salette",
+    "slug": "fpes-lasalette",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo_school.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo_school.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#C41E3A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ph.edu.lasalette.fpes"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo_school.png",
+        "backgroundColor": "#C41E3A"
+      },
+      "package": "ph.edu.lasalette.fpes"
+    },
+    "web": {
+      "favicon": "./assets/logo_school.png"
+    }
+  }
+}
